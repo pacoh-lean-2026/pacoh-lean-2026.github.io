@@ -2,8 +2,6 @@
 
 **[Open the course website](https://pacoh-lean-2026.github.io/)**
 
-[Alternate course address](https://hongseok-yang.github.io/pacoh-lean-2026/)
-
 Leni Aniva taught this course at the [2026 KIAS PACOH Winter School](https://symposia.kias.re.kr/pacoh-winter-school-2026), December 14–18, 2026.
 
 The course website links to slides, Lean handouts, exercises, and readings. Start with the [introductory slides](https://pacoh-lean-2026.github.io/lecture/introduction/) or [the first handout](https://pacoh-lean-2026.github.io/lecture/introduction/handout.lean). Use the arrow keys to move through a slide deck. The reader icon next to each lecture opens a printable version.
@@ -15,8 +13,6 @@ This site is adapted from [Leni Aniva’s course website](https://perfect-math-c
 This copy identifies the school and instructor, displays the scheduled dates consistently across time zones, and adjusts slide links and graphics for GitHub Pages. The Lean files are unchanged.
 
 ## Maintaining the site
-
-This repository publishes [pacoh-lean-2026.github.io](https://pacoh-lean-2026.github.io/). The [original GitHub repository](https://github.com/hongseok-yang/pacoh-lean-2026) serves the alternate address independently. Changes to one repository do not propagate to the other.
 
 The `docs/` directory contains the contents of `build/` from the supplied static export, with the adjustments above. The editable SvelteKit project was not included. No build step is needed.
 

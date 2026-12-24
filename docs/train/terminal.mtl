@@ -1,0 +1,12 @@
+# Blender 5.2.0 LTS MTL File: 'trains.blend'
+# www.blender.org
+
+newmtl track
+Ns 916.456055
+Ka 0.917683 0.917683 0.917683
+Kd 0.374343 0.374343 0.374343
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3

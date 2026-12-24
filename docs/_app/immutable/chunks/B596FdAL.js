@@ -1,0 +1,1 @@
+import{a6 as o,a7 as a,v as t,J as c,z as u}from"./1v7Msf3L.js";function f(e){t===null&&o(),a&&t.l!==null?l(t).m.push(e):c(()=>{const n=u(e);if(typeof n=="function")return n})}function l(e){var n=e.l;return n.u??(n.u={a:[],b:[],m:[]})}export{f as o};

@@ -1,0 +1,12 @@
+# Blender 5.2.1 LTS MTL File: 'trains.blend'
+# www.blender.org
+
+newmtl locomotive
+Ns 876.050293
+Ka 0.771342 0.771342 0.771342
+Kd 0.374343 0.226785 0.275453
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3

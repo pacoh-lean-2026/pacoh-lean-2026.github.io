@@ -1,0 +1,12 @@
+# Blender 5.2.1 LTS MTL File: 'trains.blend'
+# www.blender.org
+
+newmtl passenger
+Ns 375.529816
+Ka 0.564024 0.564024 0.564024
+Kd 0.232040 0.800007 0.186865
+Ks 0.500000 0.500000 0.500000
+Ke 0.000000 0.000000 0.000000
+Ni 1.500000
+d 1.000000
+illum 3

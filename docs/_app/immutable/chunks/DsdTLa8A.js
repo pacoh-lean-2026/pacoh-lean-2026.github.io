@@ -1,0 +1,1 @@
+import{a as e,f as m}from"./Bu-TWZrX.js";import"./DY-n03l9.js";import{c as r,r as t}from"./1v7Msf3L.js";import{s as n}from"./Dhrx1ILH.js";var p=m('<section data-markdown=""><div data-template=""><!></div></section>');function h(i,s){var a=p(),o=r(a),d=r(o);n(d,s,"default",{}),t(o),t(a),e(i,a)}export{h as M};

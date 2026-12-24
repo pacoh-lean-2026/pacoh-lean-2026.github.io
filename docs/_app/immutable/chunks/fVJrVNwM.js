@@ -1,4 +1,4 @@
-import{a as o,f as n}from"./Bu-TWZrX.js";import"./DY-n03l9.js";import{n as t}from"./1v7Msf3L.js";const r={id:"CS 99",title:"Functional Programming and Theorem Proving in Lean 4 (2026 KIAS PACOH Winter School)"},{id:h,title:c}=r;var l=n(`<h2>Overview</h2> <p>Historically, mathematics have almost always been done in <em>prose</em>:
+import{a as o,f as n}from"./Bu-TWZrX.js";import"./DY-n03l9.js";import{n as t}from"./1v7Msf3L.js";const r={id:"2026 KIAS PACOH Winter School",title:"Functional Programming and Theorem Proving in Lean 4"},{id:h,title:c}=r;var l=n(`<h2>Overview</h2> <p>Historically, mathematics have almost always been done in <em>prose</em>:
 natural language text describing the relevant steps and logic involved. With
 the help of <em>Proof Assistants</em>, computers can automatically check
 mathematical proofs and reasoning. In this course we will give an
